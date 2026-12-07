@@ -1,4 +1,4 @@
 [submodule "jemalloc-sys/jemalloc"]
 	path = jemalloc-sys/jemalloc
-	url = https://github.com/JustRustThings/jemalloc
-	branch = stuff-5.4.0
+	url = https://github.com/mat-gas/jemalloc
+	branch = stuff-5.4.0-bitmap-size-t
